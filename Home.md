@@ -1,4 +1,4 @@
 ## Available Documents
 
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/SosnovschenkoR/spring-framework/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY)
-* [Vagrant. Установка и первый запуск] (http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
+* [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
