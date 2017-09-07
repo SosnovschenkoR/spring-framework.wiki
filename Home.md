@@ -3,5 +3,5 @@
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/SosnovschenkoR/spring-framework/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY)
 * [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
 * [CoreOS Vagrant (Git)](https://github.com/coreos/coreos-vagrant)
-
 * [Discover Vagrant Boxes](https://app.vagrantup.com/boxes/search)
+* [Установка vagrant + VirtualBox](http://help.ubuntu.ru/wiki/vagrant)
