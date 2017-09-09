@@ -8,3 +8,5 @@
 * [NFS plugin for Vagrant on Windows](https://github.com/winnfsd/vagrant-winnfsd)
 * [MariaDB Galera Cluster](http://ru.bmstu.wiki/MariaDB_Galera_Cluster)
 * [CoreOS — Linux для минималистичных кластеров](https://habrahabr.ru/post/244585/)
+
+* [Performing manual CoreOS Container Linux rollbacks](https://coreos.com/os/docs/latest/manual-rollbacks.html#performing-a-manual-rollback)
