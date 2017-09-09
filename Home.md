@@ -5,3 +5,4 @@
 * [CoreOS Vagrant (Git)](https://github.com/coreos/coreos-vagrant)
 * [Discover Vagrant Boxes](https://app.vagrantup.com/boxes/search)
 * [Установка vagrant + VirtualBox](http://help.ubuntu.ru/wiki/vagrant)
+* [NFS plugin for Vagrant on Windows](https://github.com/winnfsd/vagrant-winnfsd)
