@@ -7,3 +7,4 @@
 * [Установка vagrant + VirtualBox](http://help.ubuntu.ru/wiki/vagrant)
 * [NFS plugin for Vagrant on Windows](https://github.com/winnfsd/vagrant-winnfsd)
 * [MariaDB Galera Cluster](http://ru.bmstu.wiki/MariaDB_Galera_Cluster)
+* [CoreOS — Linux для минималистичных кластеров](https://habrahabr.ru/post/244585/)
