@@ -6,7 +6,8 @@
 ### Ansible
 * [Managing CoreOS with Ansible](https://coreos.com/blog/managing-coreos-with-ansible.html)
 * [coreos-bootstrap, install python](https://github.com/defunctzombie/ansible-coreos-bootstrap)
-  ansible -i inventory/vagrant all -m setup - 
+  
+ansible -i inventory/vagrant all -m setup - информация о хостах
 
 ### Install
 * [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
