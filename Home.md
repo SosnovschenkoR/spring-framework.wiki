@@ -3,6 +3,8 @@
 ### SSH
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/SosnovschenkoR/spring-framework/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY)
 * [Добавить закрытый ключ на другие компьютеры в сети](https://coreos.com/os/docs/latest/quickstart.html)
+### Ansible
+* [coreos-bootstrap, install python](https://github.com/defunctzombie/ansible-coreos-bootstrap)
 
 * [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
 * [CoreOS Vagrant (Git)](https://github.com/coreos/coreos-vagrant)
