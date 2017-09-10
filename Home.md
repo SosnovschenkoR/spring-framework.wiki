@@ -5,7 +5,7 @@
 * [Добавить закрытый ключ на другие компьютеры в сети](https://coreos.com/os/docs/latest/quickstart.html)
 ### Ansible
 * [coreos-bootstrap, install python](https://github.com/defunctzombie/ansible-coreos-bootstrap)
-
+### Install
 * [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
 * [CoreOS Vagrant (Git)](https://github.com/coreos/coreos-vagrant)
 * [Vagrant Boxes repository](https://app.vagrantup.com/boxes/search)
