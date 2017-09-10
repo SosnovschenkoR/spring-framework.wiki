@@ -1,8 +1,9 @@
 ## Available Documents
 
-# SSH
+### SSH
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/SosnovschenkoR/spring-framework/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY)
 * [Добавить закрытый ключ на другие компьютеры в сети](https://coreos.com/os/docs/latest/quickstart.html)
+
 * [Vagrant. Установка и первый запуск](http://sysadm.pp.ua/linux/sistemy-virtualizacii/vagrant-begin.html)
 * [CoreOS Vagrant (Git)](https://github.com/coreos/coreos-vagrant)
 * [Vagrant Boxes repository](https://app.vagrantup.com/boxes/search)
@@ -10,5 +11,5 @@
 * [NFS plugin for Vagrant on Windows](https://github.com/winnfsd/vagrant-winnfsd)
 * [MariaDB Galera Cluster](http://ru.bmstu.wiki/MariaDB_Galera_Cluster)
 * [CoreOS — Linux для минималистичных кластеров](https://habrahabr.ru/post/244585/)
-
+Настроить DHCP для public_network
 * [Performing manual CoreOS Container Linux rollbacks](https://coreos.com/os/docs/latest/manual-rollbacks.html#performing-a-manual-rollback)
