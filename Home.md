@@ -22,5 +22,6 @@ ansible -i inventory/vagrant all -m setup - информация о хостах
 * [Performing manual CoreOS Container Linux rollbacks](https://coreos.com/os/docs/latest/manual-rollbacks.html#performing-a-manual-rollback)
 
 * [The Twelve-Factor App](https://12factor.net/ru/)
+
 ### kubectl
-*[Установить пакетный менеджер Сhocolatey](https://chocolatey.org/install)
+* [Установить пакетный менеджер Сhocolatey](https://chocolatey.org/install)
