@@ -3,6 +3,7 @@
 ### SSH
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/SosnovschenkoR/spring-framework/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY)
 * [Добавить закрытый ключ на другие компьютеры в сети](https://coreos.com/os/docs/latest/quickstart.html)
+* [Using SSH-keys For Authentication](https://www.upcloud.com/support/using-ssh-keys-for-authentication)
 ### Ansible
 * [Managing CoreOS with Ansible](https://coreos.com/blog/managing-coreos-with-ansible.html)
 * [coreos-bootstrap, install python](https://github.com/defunctzombie/ansible-coreos-bootstrap)
